@@ -1,4 +1,4 @@
-# 💻 Evaluación 3 - Frontend (React + Bootstrap)
+# 💻 Calculadora de Salario --Frontend-- (React + Bootstrap)
 
 Aplicación web desarrollada en **React** con **Bootstrap** como parte de la Evaluación Sumativa 3 de Frontend.  
 El proyecto consiste en un **formulario interactivo** para calcular la **Renta Líquida** de colaboradores, aplicando validaciones y operaciones sobre datos almacenados en **arreglos**.
